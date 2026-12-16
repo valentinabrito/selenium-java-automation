@@ -8,7 +8,7 @@ Automatizar los flujos principales de la aplicación aplicando buenas prácticas
 ## 🛠️ Tecnologías
 - Java 17
 - Selenium WebDriver 4
-- TestNG
+- JUnit
 - Maven
 - Git / GitHub
 
